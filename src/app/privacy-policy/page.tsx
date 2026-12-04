@@ -13,11 +13,11 @@ export default function PrivacyPage() {
       title="Privacy Policy"
       crumb="Privacy Policy"
       sections={[
-        { h: "This is a demo", p: "This prototype has no backend. Forms do not transmit data; some entries (booking drafts, newsletter preference, last Kundli input) are stored only in your own browser's localStorage and can be cleared at any time by clearing site data." },
-        { h: "Information we would collect", p: "In the live service: your name, contact details, birth date, time and place, and the questions you share, used solely to prepare and deliver consultations." },
-        { h: "Confidentiality", p: "Birth details and consultation notes would be kept confidential and never sold or shared with third parties, except where required by law." },
-        { h: "Your rights", p: "You would be able to request access to, correction of, or deletion of your personal data by contacting us." },
-        { h: "Contact", p: "Questions about privacy can be sent by email to contactmsastrologer@gmail.com or on WhatsApp at +91-9205573935." },
+        { h: "What we collect", p: "Only what you choose to send — your name, birth details and question — when you contact Mahender Singh on WhatsApp, by phone or by email." },
+        { h: "How it is used", p: "Solely to prepare and give your consultation." },
+        { h: "Confidentiality", p: "Your details and questions are kept strictly private and never sold or shared, except where the law requires." },
+        { h: "This website", p: "The booking form does not store your data. It simply opens WhatsApp or your email app with your message ready to send." },
+        { h: "Contact", p: "Privacy questions: contactmsastrologer@gmail.com or WhatsApp +91-9205573935." },
       ]}
     />
   );

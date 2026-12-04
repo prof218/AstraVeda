@@ -2,7 +2,7 @@ import type { ComponentProps, ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
 const fieldBase =
-  "w-full rounded-[10px] border border-line bg-white/[0.035] px-4 text-base text-star placeholder:text-faint sm:text-[0.95rem] transition-[border-color,box-shadow,background-color] duration-200 outline-none hover:border-line-strong focus:border-lavender/60 focus:bg-white/[0.06] aria-[invalid=true]:border-danger/70";
+  "w-full rounded-[10px] border border-line bg-surface px-4 text-base text-star placeholder:text-faint sm:text-[0.95rem] transition-[border-color,box-shadow,background-color] duration-200 outline-none hover:border-line-strong focus:border-lavender/60 focus:bg-surface-2 aria-[invalid=true]:border-danger/70";
 
 export function Field({
   label, htmlFor, error, hint, required, children, className,

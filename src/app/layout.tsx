@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Manrope } from "next/font/google";
-import { Toaster } from "sonner";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { ScrollToTop } from "@/components/layout/scroll-to-top";
@@ -28,7 +27,7 @@ export const metadata: Metadata = {
     template: `%s · ${site.name}`,
   },
   description: site.description,
-  keywords: ["vedic astrology", "kundli", "horoscope", "numerology", "vastu", "astrologer consultation", "marriage compatibility"],
+  keywords: ["Mahender Singh astrologer", "Vedic astrology", "KP astrology", "Lal Kitab", "numerology", "astrology consultation", "MS Astrology"],
   openGraph: {
     type: "website",
     siteName: site.name,
@@ -43,11 +42,11 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: "#05030b",
-  colorScheme: "dark",
+  colorScheme: "dark light",
 };
 
 // Runs before first paint: enables hero intro hiding only when motion is allowed.
-const motionScript = `try{if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion-ok')}catch(e){}`;
+const motionScript = `try{var d=document.documentElement;if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("motion-ok");var t=localStorage.getItem("ms-theme");if(t==="light"||(!t&&window.matchMedia("(prefers-color-scheme: light)").matches))d.classList.add("light")}catch(e){}`;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
@@ -63,18 +62,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main id="main">{children}</main>
         <Footer />
         <ScrollToTop />
-        <Toaster
-          theme="dark"
-          position="bottom-center"
-          toastOptions={{
-            style: {
-              background: "rgba(14,10,30,0.92)",
-              border: "1px solid rgba(255,255,255,0.12)",
-              color: "#f8fafc",
-              backdropFilter: "blur(12px)",
-            },
-          }}
-        />
       </body>
     </html>
   );

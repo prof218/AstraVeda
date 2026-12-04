@@ -6,7 +6,7 @@ const NEAR_FULL: [number, number, number] = [0.22, 0.3, 0.93];
 
 export function FinalCta() {
   return (
-    <section aria-labelledby="cta-title" className="relative isolate overflow-hidden pb-56 pt-24 sm:pb-72 sm:pt-32">
+    <section aria-labelledby="cta-title" className="theme-dark relative isolate overflow-hidden bg-void pb-56 pt-24 sm:pb-72 sm:pt-32">
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         <div className="starfield absolute inset-0 opacity-60" />
         {/* moonrise: a near-full Moon rising from the bottom edge */}
@@ -20,10 +20,10 @@ export function FinalCta() {
         <div data-reveal className="mx-auto max-w-3xl">
           <p className="eyebrow mb-6">Begin today</p>
           <h2 id="cta-title" className="text-5xl leading-[1.02] tracking-[-0.02em] sm:text-6xl lg:text-7xl">
-            Your cosmic journey begins here
+            One conversation can change your direction
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-lg text-star/65">
-            Take the first step toward understanding your path with personalized astrological guidance.
+            Talk to Mahender Singh today.
           </p>
           <div className="mt-10 flex justify-center">
             <ButtonLink href="/book-consultation" size="lg">

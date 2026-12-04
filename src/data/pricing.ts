@@ -8,8 +8,8 @@ export const pricingPlans: PricingPlan[] = [
     price: 1100,
     duration: "10 minutes",
     modes: ["Phone"],
-    features: ["One specific question answered", "Based on your birth chart", "Quick, focused guidance", "Book on WhatsApp or email"],
-    bookingService: "general",
+    features: ["One question, answered clearly", "Read from your birth chart", "Quick and focused"],
+    bookingService: "one-question",
   },
   {
     id: "phone-30",
@@ -17,9 +17,9 @@ export const pricingPlans: PricingPlan[] = [
     price: 2100,
     duration: "30 minutes",
     modes: ["Phone"],
-    features: ["Discuss your main concerns in depth", "Vedic, KP, Lal Kitab & Numerology insight", "Timing and practical next steps", "Simple, affordable remedies", "Complete confidentiality"],
+    features: ["Your main concerns, in depth", "Timing and next steps", "Simple, low-cost remedies", "Completely confidential"],
     highlighted: true,
-    bookingService: "vedic",
+    bookingService: "phone-30",
   },
   {
     id: "email-3",
@@ -27,7 +27,7 @@ export const pricingPlans: PricingPlan[] = [
     price: 1100,
     duration: "Reply in 7–10 days",
     modes: ["Email"],
-    features: ["Ask up to 3 questions", "Detailed written answers", "Useful if you are abroad or prefer writing", "Keep the guidance for reference"],
-    bookingService: "general",
+    features: ["Up to 3 questions", "Detailed written answers", "Ideal if you live abroad"],
+    bookingService: "email-3",
   },
 ];

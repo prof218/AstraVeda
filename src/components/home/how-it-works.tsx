@@ -10,10 +10,10 @@ import { SectionHeading } from "@/components/common/section";
 if (typeof window !== "undefined") gsap.registerPlugin(ScrollTrigger);
 
 const steps: { title: string; text: string; icon: IconName }[] = [
-  { title: "Choose Your Service", text: "Pick the consultation that fits your question — or a general session if you're unsure.", icon: "sparkles" },
-  { title: "Share Your Birth Details", text: "Date, exact time and place of birth let us prepare your chart in advance.", icon: "scroll" },
-  { title: "Schedule Your Consultation", text: "Choose a date and time slot, and whether you'd like a phone call or an email consultation.", icon: "calendar" },
-  { title: "Receive Personal Guidance", text: "A focused, unhurried session with clear insights and practical next steps.", icon: "star" },
+  { title: "Choose", text: "Phone call, one question, or email.", icon: "sparkles" },
+  { title: "Share", text: "Your birth details and your question.", icon: "scroll" },
+  { title: "Send", text: "One tap — on WhatsApp or by email.", icon: "message" },
+  { title: "Get clarity", text: "Honest guidance and simple next steps.", icon: "star" },
 ];
 
 export function HowItWorks() {
@@ -43,9 +43,8 @@ export function HowItWorks() {
       <div className="container-cosmic relative">
         <SectionHeading
           id="how-title"
-          eyebrow="How Consultation Works"
-          title={<>Four steps to <em className="text-gradient">clarity</em></>}
-          description="A simple, calm process from the moment you choose a service to the guidance you take away."
+          eyebrow="How it works"
+          title={<>Four steps <em>to clarity.</em></>}
         />
 
         <ol data-steps className="relative mt-20 grid gap-12 lg:grid-cols-4 lg:gap-8">

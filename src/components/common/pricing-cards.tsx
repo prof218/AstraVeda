@@ -14,7 +14,7 @@ export function PricingCards() {
             "relative flex flex-col rounded-[20px] p-8 sm:p-10",
             plan.highlighted
               ? "border border-lavender/40 bg-abyss lg:-my-4 lg:py-14"
-              : "border border-line bg-white/[0.025]",
+              : "border border-line bg-surface",
           )}
         >
           {plan.highlighted && (
@@ -36,7 +36,7 @@ export function PricingCards() {
           <ul className="mt-7 flex-1 space-y-3.5">
             {plan.features.map((f) => (
               <li key={f} className="flex gap-3 text-sm text-muted">
-                <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-violet/20 text-lavender">
+                <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-surface-2 text-lavender">
                   <Check className="size-3" aria-hidden />
                 </span>
                 {f}
@@ -44,7 +44,7 @@ export function PricingCards() {
             ))}
           </ul>
           <ButtonLink
-            href={`/book-consultation?service=${plan.bookingService}`}
+            href={`/book-consultation?type=${plan.bookingService}`}
             variant={plan.highlighted ? "primary" : "secondary"}
             className="mt-9 w-full"
             aria-label={`Book ${plan.name}`}

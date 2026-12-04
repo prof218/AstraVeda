@@ -6,12 +6,12 @@ type Variant = "primary" | "secondary" | "ghost";
 type Size = "sm" | "md" | "lg";
 
 const base =
-  "relative inline-flex items-center justify-center gap-2 rounded-[10px] font-medium whitespace-nowrap select-none transition-[background-color,border-color,color,transform] duration-150 ease-[var(--ease-cosmic)] active:scale-[0.98] disabled:pointer-events-none disabled:opacity-45";
+  "relative inline-flex items-center justify-center gap-2 rounded-[10px] font-medium whitespace-nowrap select-none transition-[background-color,border-color,color,transform,opacity] duration-150 ease-[var(--ease-cosmic)] active:scale-[0.98] disabled:pointer-events-none disabled:opacity-45";
 
 const variants: Record<Variant, string> = {
-  // Off-white from the ramp with dark text, soft top highlight — no glow.
-  primary: "bg-[#eeecf4] text-[#0b0914] shadow-[inset_0_1px_0_rgba(255,255,255,0.6)] hover:bg-white",
-  secondary: "border border-line-strong bg-white/[0.04] text-star hover:border-white/25 hover:bg-white/[0.07]",
+  // High-contrast fill from the theme (off-white on dark, ink on light).
+  primary: "bg-btn text-btn-text hover:opacity-90",
+  secondary: "border border-line-strong bg-surface text-star hover:border-lavender/50 hover:bg-surface-2",
   ghost: "!h-auto !px-0 text-lavender hover:text-star",
 };
 

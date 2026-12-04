@@ -36,7 +36,7 @@ export function SectionHeading({
 /** Honest label for placeholder / demo content. */
 export function DemoNote({ children, className }: { children?: ReactNode; className?: string }) {
   return (
-    <p className={cn("inline-flex items-center gap-2 rounded-full border border-line bg-white/[0.03] px-3 py-1 text-[0.7rem] tracking-wide text-faint", className)}>
+    <p className={cn("inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1 text-[0.7rem] tracking-wide text-faint", className)}>
       <Info className="size-3.5 shrink-0 text-lavender/70" aria-hidden />
       {children ?? "Demo content — replace with verified client information"}
     </p>

@@ -1,27 +1,77 @@
 @import "tailwindcss";
 
 /* ------------------------------------------------------------------ */
-/*  Design tokens — Cosmic Luxury                                      */
+/*  Theme tokens — dark (default) and light                            */
 /* ------------------------------------------------------------------ */
+/* Dark values. .theme-dark keeps night-sky sections dark in both themes. */
+:root,
+.theme-dark,
+html.light .theme-dark {
+  --bg: #05030b;
+  --bg-raised: #0b0819;
+  --surface: rgb(255 255 255 / 0.035);
+  --surface-2: rgb(255 255 255 / 0.07);
+  --text: #f8fafc;
+  --text-2: #a9a8b8;
+  --text-3: #7c7a8e;
+  --line: rgb(255 255 255 / 0.1);
+  --line-strong: rgb(255 255 255 / 0.18);
+  --accent: #c4b5fd;
+  --brass: #cdb488;
+  --danger: #fb7185;
+  --btn-bg: #eeecf4;
+  --btn-text: #0b0914;
+  --em: rgb(248 250 252 / 0.62);
+  --cta-from: #8b5cf6;
+  --cta-to: #a78bfa;
+  color-scheme: dark;
+}
+html.light {
+  /* warm light theme: cream, maroon and gerua (saffron) */
+  --bg: #fbf6ee;
+  --bg-raised: #fffdf8;
+  --surface: rgb(122 31 43 / 0.035);
+  --surface-2: rgb(122 31 43 / 0.075);
+  --text: #2b1512;
+  --text-2: #5c3d36;
+  --text-3: #806058;
+  --line: rgb(90 30 20 / 0.12);
+  --line-strong: rgb(90 30 20 / 0.22);
+  --accent: #7a1f2b;
+  --brass: #c8561a;
+  --danger: #b91c1c;
+  --btn-bg: #7a1f2b;
+  --btn-text: #fffaf2;
+  --em: #c8561a;
+  --cta-from: #7a1f2b;
+  --cta-to: #d4621a;
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-void: var(--bg);
+  --color-abyss: var(--bg-raised);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-star: var(--text);
+  --color-muted: var(--text-2);
+  --color-faint: var(--text-3);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-lavender: var(--accent);
+  --color-brass: var(--brass);
+  --color-danger: var(--danger);
+  --color-btn: var(--btn-bg);
+  --color-btn-text: var(--btn-text);
+}
 @theme {
-  --color-void: #05030b;
-  --color-abyss: #0a0717;
   --color-deep: #120c26;
   --color-nebula: #35106b;
   --color-violet: #8b5cf6;
   --color-violet-soft: #a78bfa;
   --color-sky: #38bdf8;
-  --color-lavender: #c4b5fd;
-  --color-star: #f8fafc;
-  --color-muted: #a1a1aa;
-  --color-faint: #71717a;
   --color-solar: #f4c983;
-  --color-brass: #cdb488;
   --color-ember: #f59e6b;
-  --color-line: rgb(255 255 255 / 0.1);
-  --color-line-strong: rgb(255 255 255 / 0.18);
-  --color-glass: rgb(255 255 255 / 0.035);
-  --color-danger: #fb7185;
   --color-success: #5eead4;
 
   --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
@@ -63,7 +113,6 @@
 @layer base {
   html {
     background: var(--color-void);
-    color-scheme: dark;
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
   }
@@ -80,8 +129,8 @@
     -moz-osx-font-smoothing: grayscale;
   }
   ::selection {
-    background: rgb(196 181 253 / 0.35);
-    color: #fff;
+    background: color-mix(in srgb, var(--accent) 30%, transparent);
+    color: var(--text);
   }
   h1, h2, h3, h4, .font-display {
     font-variant-numeric: lining-nums;
@@ -95,7 +144,7 @@
   /* emphasis in headings by colour, not italics */
   :is(h1, h2, h3) em {
     font-style: normal;
-    color: rgb(248 250 252 / 0.62);
+    color: var(--em);
   }
   p { text-wrap: pretty; }
   :focus-visible {
@@ -154,12 +203,12 @@
 }
 
 @utility glass {
-  background: #0e0c19;
+  background: var(--bg-raised);
   border: 1px solid var(--color-line);
 }
 
 @utility hairline {
-  background: rgb(248 250 252 / 0.1);
+  background: var(--line);
   height: 1px;
 }
 
@@ -177,7 +226,7 @@
   font-size: 0.85rem;
   font-weight: 500;
   letter-spacing: 0;
-  color: rgb(248 250 252 / 0.6);
+  color: var(--text-2);
   &::before {
     content: "";
     width: 2.25rem;
@@ -301,3 +350,9 @@ html.motion-ok.hero-ready [data-hero-in] { animation: none; }
 @media (prefers-reduced-motion: reduce) {
   .hero-comet { animation: none; opacity: 0.9; transform: none; }
 }
+
+/* light theme: soften the white starfield dots on inner pages */
+html.light .starfield { opacity: 0.18 !important; filter: invert(1) hue-rotate(180deg); }
+/* smooth theme switch for surfaces (not for animated layers) */
+html.theme-switching, html.theme-switching * { transition: background-color .3s ease, color .3s ease, border-color .3s ease !important; }
+html.light .theme-dark .starfield { opacity: 0.6 !important; filter: none; }

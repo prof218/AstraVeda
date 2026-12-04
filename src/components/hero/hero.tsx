@@ -74,10 +74,10 @@ const GLOW_STARS = (() => {
 })();
 
 const FEATURES = [
-  { label: "Birth Chart\nAnalysis", href: "/services/kundli-analysis", Icon: OrbitIcon },
-  { label: "Love & Relationship\nGuidance", href: "/services/love-relationship", Icon: Heart },
-  { label: "Career & Finance\nInsights", href: "/services/career-business", Icon: Briefcase },
-  { label: "Remedies &\nSolutions", href: "/remedies", Icon: Flower2 },
+  { label: "Marriage &\nRelationships", href: "/services#areas", Icon: Heart },
+  { label: "Career &\nWealth", href: "/services#areas", Icon: Briefcase },
+  { label: "Going\nAbroad", href: "/services#areas", Icon: OrbitIcon },
+  { label: "Simple\nRemedies", href: "/services#areas", Icon: Flower2 },
 ];
 
 export function Hero() {
@@ -252,7 +252,7 @@ export function Hero() {
     <section
       ref={root}
       aria-labelledby="hero-title"
-      className="relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-[#050510] md:h-[100svh] md:min-h-[760px] md:max-h-[980px]"
+      className="theme-dark relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-[#050510] md:h-[100svh] md:min-h-[760px] md:max-h-[980px]"
     >
       {/* ================= Universe ================= */}
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
@@ -369,7 +369,7 @@ export function Hero() {
             </span>
           </h1>
           <p className="mx-auto mt-5 max-w-xl text-[0.95rem] leading-7 text-[#F8F7FF]/80 sm:text-lg">
-            30 years of experience in Vedic Astrology, Lal Kitab, KP and Numerology — honest guidance for life’s problems, with no false promises.
+            30 years. Six branches of astrology. Honest answers — no false promises.
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-4 xs:flex-row xs:gap-8">
             <Link

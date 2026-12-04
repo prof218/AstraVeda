@@ -4,10 +4,10 @@ import { ButtonLink } from "@/components/ui/button";
 
 /** Compact consultation CTA used at the end of inner pages. */
 export function CtaBand({
-  title = <>Ready for <em className="text-gradient">personal guidance?</em></>,
-  text = "Book a one-to-one consultation and get answers based on your own birth chart.",
+  title = <>Ready for <em>a clear answer?</em></>,
+  text = "Book a consultation with Mahender Singh.",
   href = "/book-consultation",
-  label = "Book Your Consultation",
+  label = "Book Consultation",
 }: { title?: ReactNode; text?: string; href?: string; label?: string }) {
   return (
     <section className="py-20 sm:py-28">

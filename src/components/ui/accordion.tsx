@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
  */
 export function Accordion({ items, name, className }: { items: { q: string; a: string }[]; name?: string; className?: string }) {
   return (
-    <div className={cn("divide-y divide-line rounded-2xl border border-line bg-white/[0.02]", className)}>
+    <div className={cn("divide-y divide-line rounded-2xl border border-line bg-surface", className)}>
       {items.map((item, i) => (
         <details key={item.q} name={name} className="group px-6 [&_summary::-webkit-details-marker]:hidden" open={i === 0}>
           <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-left font-semibold text-star transition-colors hover:text-lavender">
